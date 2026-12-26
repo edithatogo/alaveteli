@@ -69,3 +69,10 @@ This file tracks all major tracks for the project. Each track has its own detail
   *Paired fyi-cli issue: [#148](https://github.com/edithatogo/fyi-cli/issues/148)*
   *Link: [./tracks/endorsed_client_route_20260710/](./tracks/endorsed_client_route_20260710/)*
   *Description: Plan sysadmin-controlled enablement, bounded access, observability, and kill-switch semantics before any upstream Alaveteli engagement.*
+
+---
+
+- [ ] **Track: Adopt the bounded source-only merge-conflict observer**
+  *Link: [./tracks/merge_conflict_observer_20261202/index.md](./tracks/merge_conflict_observer_20261202/index.md)*
+  *GitHub child issue: [#100](https://github.com/edithatogo/alaveteli/issues/100); parent rollout: [repository-standards #192](https://github.com/edithatogo/repository-standards/issues/192).*
+  *Delivery posture: Draft source candidate; native checks, measured PR health audit and receiving-develop evidence remain open. No existing track state changes.*

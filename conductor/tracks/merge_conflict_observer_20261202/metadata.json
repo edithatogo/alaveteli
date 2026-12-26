@@ -1,0 +1,26 @@
+{
+  "track_id": "merge_conflict_observer_20261202",
+  "type": "chore",
+  "status": "new",
+  "created_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "description": "Adopt the immutable read-only central conflict observer with independent native and receiving acceptance.",
+  "github_issue": 100,
+  "github_issue_url": "https://github.com/edithatogo/alaveteli/issues/100",
+  "github_parent_url": "https://github.com/edithatogo/repository-standards/issues/192",
+  "base_ref": "origin/develop",
+  "base_revision": "58d2f13e089145307b0d1d5ca460d08cfb84384a",
+  "base_tree": "6b9206dbedf253a399dddc9e5ef76e2c4ffa2730",
+  "standards_revision": "815472862ddc38564816363f1d7d98a9a83306dd",
+  "risk_policy": "no-known-risk-accepted",
+  "delivery_model": "one-child-issue-one-focused-pr",
+  "source_candidate": true,
+  "native_qualified": false,
+  "audit_score": null,
+  "receiving_execution_verified": false,
+  "unresolved": [
+    "native-ruby-rspec-rubocop-brakeman-and-required-checks",
+    "measured-pr-health-audit",
+    "normal-integration-and-receiving-observer-evidence"
+  ]
+}
