@@ -24,6 +24,11 @@
 - [ ] Add offline fixtures/specs for enabled, disabled, unauthorized,
   throttled, degraded, revoked, and over-budget behavior.
 
+> CHECKPOINT (2026-07-26): The capability contract is a planning artifact only.
+> It defines exact-version negotiation, finite instance-controlled limits,
+> fail-closed disabled/unauthorized/revoked behavior, and remote MCP disabled
+> by default. Implementation remains gated on the listed offline sensors.
+
 ## Phase 2: Fork implementation slices
 
 - [ ] Create one focused issue/PR per server control concern.
